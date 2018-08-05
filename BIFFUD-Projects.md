@@ -90,7 +90,9 @@ Nobody wants to read facts about eggs .... ( or do they? 🤔 ) We are spending 
 
 ## Emoji Compass
 ### Tagline
-A magic 8-ball for people who read "His Dark Materials"
+You ask the compass,
+"How am I going to die?"
+It answers, "🦉🍞."
 
 ### Description
 The Dark Materials trilogy is centered around a "Golden Compass". Its official name is alethiometer, or "truth measure". The device is like a compass, in that it's the size of a pocketwatch and has needles that spin toward answers. Its face shows 36 symbols, each of which can represent 12+ ideas, concepts, or literal meanings.
@@ -103,27 +105,37 @@ To use the compass, the user sets the three needles to three symbols that frame 
 * [App Store Listing]()
 * [Demo URL]()
 
+***
+
 ## Scriptchat
 ### Tagline
+A screenwriter for your inane Internet chatter.
 
 ### Description
+Research suggests that that there is no such thing as a singular "true self" [citation needed], and that one's behavior instead subtly transforms when one is placed into different contexts, for various reasons, such as the desire to be accepted by a social group, or to attain status in one context but to remain unnoticed in another [citation needed]. When observing a person interacting with a particular social group, physical and behavioral cues, including posture, location and proximity to other persons, speech patterns, volume, gestures, and other interpersonal dynamics are signs of the role that this person plays within this group [citation needed]. As such, all real-life interaction are inherently performative [citation needed]. Yet, when these cues are stripped away, as in the case of a text-only medium like Internet chat, one's intended intonation and voice are obscured, and indeed the speaker is stripped of personality and performance [citation needed]. By interpreting the subtle cues that may be present in the act of typing itself, physical cues can be translated into stage direction for later re-enactment [citation needed]. Yet the multitudes of differing adaptions of the textual content of a play lends itself to a rich tapestry of interpretation, reminding us that all text, and perhaps even all physical and behavioral cues, are filtered through many lenses including that of the viewer, such that the "true self" of the original speaker may remain completely unknowable [citation needed].
 
 ### Associated Links
-* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
-* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
+* [GitHub Repo](https://github.com/BadIdeaFactory/scriptchat)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/46)
 
-### Press Coverage
+***
 
 ## Truth Goggles
 ### Tagline
+🤔 is hard, let mindless 🤖s help you do it 
 
 ### Description
+Truth Goggles is an attempt to help people 🤔 more carefully when reading information online. It's based on cutting edge science about all the ways people can screw up with consuming information. There are so many ways. This project is funded by the Duke University's Tech and Check initiative.
 
 ### Associated Links
-* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
-* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
+* [GitHub Repo](https://github.com/BadIdeaFactory/truth-goggles)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/54)
 
 ### Press Coverage
+* [Truth Goggles are back! And ready for the next era of fact-checking](http://www.niemanlab.org/2018/04/truth-goggles-are-back-and-ready-for-the-next-era-of-fact-checking/)
+* [Pop-up fact-checking app Truth Goggles aims to challenge readers’ biases](https://reporterslab.org/truth-goggles-pop-up-fact-checking-app-bias/)
+* [Beyond the Truth-o-meter](https://www.cjr.org/first_person/beyond-the-truth-o-meter.php)
+* [The Fact-Checkers Who Want to Save the World](https://www.theringer.com/2018/7/23/17601346/independent-fact-checkers-facebook-google)
 
 ## Signature Effects
 ### Tagline
