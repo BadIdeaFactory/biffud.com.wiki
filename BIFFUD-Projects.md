@@ -15,6 +15,7 @@ Possible Needs
 3. Graphic Design
 4. Code
 5. Users
+6. {Specialized Needs / freeform entry}
 ```
 
 ## The Glorious Contextubot
