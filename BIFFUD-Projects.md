@@ -1,11 +1,20 @@
 ```
-COMMON CONTENT: Tagline, description, github link, project application, primary image, secondary images, associated links, press coverage, DONATE TO SUPPORT button
+COMMON CONTENT: Tagline, description, github link, project application, primary image, secondary images, associated links, press coverage, DONATE TO SUPPORT button, Needs
 ```
 
 ```
 NOTE: TWO SECTIONS
 1. Active Projects
 2. Hibernating Projects
+```
+
+```
+Possible Needs
+1. Money
+2. UI / UX
+3. Graphic Design
+4. Code
+5. Users
 ```
 
 ## The Glorious Contextubot
