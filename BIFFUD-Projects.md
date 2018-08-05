@@ -1,5 +1,5 @@
 ```
-COMMON CONTENT: Tagline, description, github link, project application, primary image, secondary images, associated links, press coverage, DONATE TO SUPPORT button, Needs
+COMMON CONTENT: Tagline, description, github link, project application, primary image, secondary images, associated links, press coverage, DONATE TO SUPPORT button, Needs, emoji, BIFFUD number.
 ```
 
 ```
