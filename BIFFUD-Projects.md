@@ -181,14 +181,16 @@ To settle a debt, Zenmo first takes an equivalent amount in a cryptocurrency. Ne
 
 ## BuyTime
 ### Tagline
+Time is the ultimate futures market.
 
 ### Description
+In his Second Treatise on Government, the philosopher John Locke asked by what right an individual can claim to own one part of the world, when, according to the Bible, God gave the world to all humanity in common. He answered that persons own themselves and therefore their own labor. When a person works, that labor enters into the object. Thus, the object becomes the property of that person.
+
+BuyTime is a website in which one can buy periods of time.
+
 
 ### Associated Links
-* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
-* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
-
-### Press Coverage
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/57)
 
 ## Talking Point Tracker
 ### Tagline
