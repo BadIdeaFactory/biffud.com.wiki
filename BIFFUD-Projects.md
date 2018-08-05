@@ -1,4 +1,12 @@
+```
 COMMON CONTENT: Tagline, description, github link, project application, primary image, secondary images, associated links, press coverage, DONATE TO SUPPORT button
+```
+
+```
+NOTE: TWO SECTIONS
+1. Active Projects
+2. Hibernating Projects
+```
 
 ## The Glorious Contextubot
 ### Tagline
@@ -72,28 +80,31 @@ Nobody wants to read facts about eggs .... ( or do they? 🤔 ) We are spending 
 
 ## Emoji Compass
 ### Tagline
-
+A magic 8-ball for people who read "His Dark Materials"
 
 ### Description
+The Dark Materials trilogy is centered around a "Golden Compass". Its official name is alethiometer, or "truth measure". The device is like a compass, in that it's the size of a pocketwatch and has needles that spin toward answers. Its face shows 36 symbols, each of which can represent 12+ ideas, concepts, or literal meanings.
 
-### GitHub
+To use the compass, the user sets the three needles to three symbols that frame the question she is posing, and then the alethiometer spins the needles to three symbols to provide a cryptic answer. This answer is truth, but must be carefully interpreted.
 
-### Primary / secondary images
+I would like to create a mobile app that replaces the 36 alethiometer symbols with emoji. The answers the app returns to users' queries will be almost completely random, but shrouded in the symbology of the novels, it'll be really hard to prove that.
+
+There's an emoji equivalent for each symbol on the compass. (Twitter's open sourced emoji collection may do it, but is two years out of date, so we may need to purchase the license to use Emoji One's updated collection).
 
 ### Associated Links
-
-### Press Coverage
+* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/45)
+* [App Store Listing]()
+* [Demo URL]()
 
 ## Scriptchat
 ### Tagline
 
 ### Description
 
-### GitHub
-
-### Primary / secondary images
-
 ### Associated Links
+* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
 
 ### Press Coverage
 
@@ -102,11 +113,9 @@ Nobody wants to read facts about eggs .... ( or do they? 🤔 ) We are spending 
 
 ### Description
 
-### GitHub
-
-### Primary / secondary images
-
 ### Associated Links
+* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
 
 ### Press Coverage
 
@@ -115,11 +124,9 @@ Nobody wants to read facts about eggs .... ( or do they? 🤔 ) We are spending 
 
 ### Description
 
-### GitHub
-
-### Primary / secondary images
-
 ### Associated Links
+* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
 
 ### Press Coverage
 
@@ -128,11 +135,9 @@ Nobody wants to read facts about eggs .... ( or do they? 🤔 ) We are spending 
 
 ### Description
 
-### GitHub
-
-### Primary / secondary images
-
 ### Associated Links
+* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
 
 ### Press Coverage
 
@@ -141,11 +146,9 @@ Nobody wants to read facts about eggs .... ( or do they? 🤔 ) We are spending 
 
 ### Description
 
-### GitHub
-
-### Primary / secondary images
-
 ### Associated Links
+* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
 
 ### Press Coverage
 
@@ -154,11 +157,9 @@ Nobody wants to read facts about eggs .... ( or do they? 🤔 ) We are spending 
 
 ### Description
 
-### GitHub
-
-### Primary / secondary images
-
 ### Associated Links
+* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
 
 ### Press Coverage
 
@@ -167,11 +168,9 @@ Nobody wants to read facts about eggs .... ( or do they? 🤔 ) We are spending 
 
 ### Description
 
-### GitHub
-
-### Primary / secondary images
-
 ### Associated Links
+* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
 
 ### Press Coverage
 
@@ -180,11 +179,9 @@ Nobody wants to read facts about eggs .... ( or do they? 🤔 ) We are spending 
 
 ### Description
 
-### GitHub
-
-### Primary / secondary images
-
 ### Associated Links
+* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
 
 ### Press Coverage
 
