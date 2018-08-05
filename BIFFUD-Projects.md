@@ -25,13 +25,8 @@ Let's make the "big picture" as interesting as the viral one.
 ### Description
 TBD
 
-### GitHub
-[Repository](https://github.com/BadIdeaFactory/contextubot)
-
-### Primary / secondary images
-TBD
-
 ### Associated Links
+* [GitHub Repo](https://github.com/BadIdeaFactory/contextubot)
 * [contextubot.com](contextubot.com)
 * [Knight Listing](https://knightfoundation.org/grants/8010)
 
@@ -50,13 +45,8 @@ Diplomacy is a game that breaks people. It involves betreyal and backstabbing ov
 
 Playing diplomacy is a bad idea in itself, but writing complex code to publicly render an otherwise private, simple game is a genuine waste of raw creative energy.
 
-### GitHub
-[GitHub Repository](https://github.com/BadIdeaFactory/overengineered-diplomacy)
-
-### Primary / secondary images
-TBD
-
 ### Associated Links
+* [GitHub Repo](https://github.com/BadIdeaFactory/overengineered-diplomacy)
 * [Project Application](https://github.com/BadIdeaFactory/corporate/issues/37)
 * [Demo Page]()
 
