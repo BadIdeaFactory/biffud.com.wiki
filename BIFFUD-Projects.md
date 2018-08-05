@@ -11,7 +11,7 @@ TBD
 [Repository](https://github.com/BadIdeaFactory/contextubot)
 
 ### Primary / secondary images
-apparently they can't be uploaded to a wiki. whatever.
+TBD
 
 ### Associated Links
 * [contextubot.com](contextubot.com)
@@ -28,12 +28,18 @@ apparently they can't be uploaded to a wiki. whatever.
 A system to publicize friend-death as robustly as possible.
 
 ### Description
+Diplomacy is a game that breaks people. It involves betreyal and backstabbing over a long period of time. The premise is simple: the players are all world powers and they control armies. Each power wants to control as much territory as possible. All moves are deterministic, there is no randomness to the game. However, people can lie about what they plan to do.
+
+Playing diplomacy is a bad idea in itself, but writing complex code to publicly render an otherwise private, simple game is a genuine waste of raw creative energy.
 
 ### GitHub
+[GitHub Repository](https://github.com/BadIdeaFactory/overengineered-diplomacy)
 
 ### Primary / secondary images
+TBD
 
 ### Associated Links
+[Demo Page]()
 
 ### Press Coverage
 
@@ -44,14 +50,19 @@ A system to publicize friend-death as robustly as possible.
 Convert locations to notes, and back.
 
 ### Description
+We translate geographic locations into a three note chord that you can play on a full sized piano keyboard.  This sounds useless, but now you can sing your directions to your friend, build an ocarina interface to google maps, or automatically generate spotify playlists for your road trip.
 
 ### GitHub
+[Github Repo](https://github.com/BadIdeaFactory/geochordinates)
 
 ### Primary / secondary images
 
 ### Associated Links
 
 ### Press Coverage
+Lol none yet
+
+***
 
 ## Egg Facts
 ### Tagline
