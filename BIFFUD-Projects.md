@@ -137,16 +137,20 @@ Truth Goggles is an attempt to help people 🤔 more carefully when reading info
 * [Beyond the Truth-o-meter](https://www.cjr.org/first_person/beyond-the-truth-o-meter.php)
 * [The Fact-Checkers Who Want to Save the World](https://www.theringer.com/2018/7/23/17601346/independent-fact-checkers-facebook-google)
 
+***
+
 ## Signature Effects
 ### Tagline
+Microsoft Word Art, but with signatures.
 
 ### Description
+(This description will be a series of word art images, similar to the content of the Project Application)
 
 ### Associated Links
-* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
-* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
+* [GitHub Repo](https://github.com/BadIdeaFactory/sigfx)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/55)
 
-### Press Coverage
+***
 
 ## Zenmo
 ### Tagline
