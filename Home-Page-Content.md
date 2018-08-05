@@ -2,7 +2,7 @@
 
 2. Tagline: "Bad ideas, expertly implemented."
 
-3. Company description: "Bad Idea Factory (BIFFUD) is an egalitarian maker collective that uses technology to make people thinking face emoji. Our projects are either fun or funded--ideally both--and everything we create is open source."
+3. Company description: "Bad Idea Factory (BIFFUD) is a maker collective that uses technology to make people thinking face emoji. Our projects are either fun or funded--ideally both--and everything we create is open source."
 
 4. Calls to action
 - "Submit an idea: anybody can propose bad ideas they want to build through BIFFUD."
