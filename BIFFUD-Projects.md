@@ -179,6 +179,8 @@ To settle a debt, Zenmo first takes an equivalent amount in a cryptocurrency. Ne
 * [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
 * [Project Application](https://github.com/BadIdeaFactory/corporate/issues/56)
 
+***
+
 ## BuyTime
 ### Tagline
 Time is the ultimate futures market.
@@ -188,9 +190,10 @@ In his Second Treatise on Government, the philosopher John Locke asked by what r
 
 BuyTime is a website in which one can buy periods of time.
 
-
 ### Associated Links
 * [Project Application](https://github.com/BadIdeaFactory/corporate/issues/57)
+
+***
 
 ## Talking Point Tracker
 ### Tagline
@@ -201,6 +204,8 @@ The Talking Point Tracker extracts the most frequent political statements aired 
 
 ### Associated Links
 * [Project Application](https://github.com/BadIdeaFactory/corporate/issues/68)
+
+***
 
 ## Swipe Stuff
 ### Tagline
@@ -216,6 +221,8 @@ Why not bring the casual, impulsive dismissiveness/acquisition of people to the 
 ### Associated Links
 * [Project Application](https://github.com/BadIdeaFactory/corporate/issues/69)
 
+***
+
 ## 4,000 Under 40
 ### Tagline
 Should not you be somebody?
@@ -227,8 +234,5 @@ Simply add your headshot and bio to the SUPER SECRET nomination page, and you're
 
 ### Associated Links
 * [Project Application](https://github.com/BadIdeaFactory/corporate/issues/71)
-
-### Press Coverage
-
 
 
