@@ -1,4 +1,4 @@
-COMMON CONTENT: Tagline, description, github link, primary image, secondary images, associated links, press coverage
+COMMON CONTENT: Tagline, description, github link, project application, primary image, secondary images, associated links, press coverage, DONATE TO SUPPORT button
 
 ## The Glorious Contextubot
 ### Tagline
@@ -39,9 +39,8 @@ Playing diplomacy is a bad idea in itself, but writing complex code to publicly 
 TBD
 
 ### Associated Links
-[Demo Page]()
-
-### Press Coverage
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/37)
+* [Demo Page]()
 
 ***
 
@@ -50,35 +49,30 @@ TBD
 Convert locations to notes, and back.
 
 ### Description
-We translate geographic locations into a three note chord that you can play on a full sized piano keyboard.  This sounds useless, but now you can sing your directions to your friend, build an ocarina interface to google maps, or automatically generate spotify playlists for your road trip.
-
-### GitHub
-[Github Repo](https://github.com/BadIdeaFactory/geochordinates)
-
-### Primary / secondary images
+Translate geographic locations into a three note chord that you can play on a full sized piano keyboard.  This sounds useless, but now you can sing your directions to your friend, build an ocarina interface to google maps, or automatically generate spotify playlists for your road trip.
 
 ### Associated Links
-
-### Press Coverage
-Lol none yet
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/41)
+* [Github Repo](https://github.com/BadIdeaFactory/geochordinates)
 
 ***
 
 ## Egg Facts
 ### Tagline
+A book about eggs.
 
 ### Description
-
-### GitHub
-
-### Primary / secondary images
+Nobody wants to read facts about eggs .... ( or do they? 🤔 ) We are spending dozens of egg hours harvesting #eggfacts, creating accompanying content / illustrations, establishing printing / shipping logistics, buying eggs and writing #eggfacts on them (stretchgoals), decorating eggs with dog hair (to create unique eggcharacters - (super stretch goals)), only to sell exactly zero copies (unless we buy them ourselves).
 
 ### Associated Links
+* [GitHub Repo](https://github.com/BadIdeaFactory/eggfacts)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
 
-### Press Coverage
+***
 
 ## Emoji Compass
 ### Tagline
+
 
 ### Description
 
