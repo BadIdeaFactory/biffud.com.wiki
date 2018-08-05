@@ -194,34 +194,39 @@ BuyTime is a website in which one can buy periods of time.
 
 ## Talking Point Tracker
 ### Tagline
+Wait, wtf are they talking about...
 
 ### Description
+The Talking Point Tracker extracts the most frequent political statements aired on broadcast television in near real-time. Political fact-checkers can use data to know which claims are catching on and being repeated to the public.
 
 ### Associated Links
-* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
-* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
-
-### Press Coverage
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/68)
 
 ## Swipe Stuff
 ### Tagline
+Amazon is a fount of random garbage.
 
 ### Description
+Amazon and Tinder have four things in common: they each offer 1) an endless supply of 2) things you don't need but 3) will seek out anyway because you believe consumption will make you feel less lonely and yet you inevitably 4) regret your decision the next morning.
+
+Shouldn't they share the same interface?
+
+Why not bring the casual, impulsive dismissiveness/acquisition of people to the realm of objects by making it possible to swipe your way through everything on Amazon? Load our app and be presented with a randomly sorted list of things that are available to buy on Amazon (possibly subject to certain minimum/maximum price restrictions as analogue to age, or categories as analogue to gender). Swipe left for the next object that you didn't know you needed, swipe right to instantly Prime it right to your house.
 
 ### Associated Links
-* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
-* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
-
-### Press Coverage
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/69)
 
 ## 4,000 Under 40
 ### Tagline
+Should not you be somebody?
 
 ### Description
+Have you ever been included on a 40-under-40 type list? Me neither! But thanks to the internet, credibility is a thing of the past, and anyone can say anything with basically no consequences.
+
+Simply add your headshot and bio to the SUPER SECRET nomination page, and you're queued for inclusion in the list. Everyone gets 40 days on the list — plenty of time to snag that job, and parlay this honor into yet more honors.
 
 ### Associated Links
-* [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
-* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/71)
 
 ### Press Coverage
 
