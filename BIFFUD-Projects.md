@@ -154,14 +154,30 @@ Microsoft Word Art, but with signatures.
 
 ## Zenmo
 ### Tagline
+Pay your debts. Eventually.
 
 ### Description
+An abbreviated strawman history of transactions:
+100 million years ago - i dunno, no money probably just dinosaur things
+10 million years ago - still no money, speed this up
+5000 years ago - Commodity money where the money itself has immediate perceived value (lame)
+4000 years ago - Standarized coins (proto-bitcoins)
+1000 years ago - Banknotes (bitpaper)
+500 years ago - federalized banking
+200 years ago - Construction of the Erie Canal begins
+50 years ago - free floating fiat currencies
+25 years ago - online banking
+15 years ago - Paypal founded
+8 years ago - Venmo founded, Bitcoin introduced
+NOW - ZENMO
+
+The history of interpersonal transactions has inexoriably moved towards faster, easier methods of settling debts. This has only accelerated with the integration of the internet and increases in computing power. However, this has left a massive opportunity - how can we provide slower, more frustrating, technically inaccurate, borderline unusable transactions to those who need them. Enter Zenmo.
+
+To settle a debt, Zenmo first takes an equivalent amount in a cryptocurrency. Next, our algorithms split that value up into hundreds or even thousands of pieces. These pieces are distributed nonuniformly to encourage random intermittent reinforcement to maximize the amount of time engaged in the transaction. Then, these amounts are recorded into paper wallets which the receiving party must check individually to receive the full debt owed. Given the underlying volatility and non-stationarity of cryptocurrencies, by the time this transaction is completed the debt will almost assuredly not be paid to the correct amount. However, the debt should probabilistically be less than it was previously (though possibly have changed hands). To complete the debt, the debtor and debtee will switch back and forth until rounding errors occur or the debt is too small to be worth the hassle. As cryptocurrencies inexplicably have miniscule discretized values, any debt could continue to be Zenmo'd back and forth for years.
 
 ### Associated Links
 * [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
-* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/42)
-
-### Press Coverage
+* [Project Application](https://github.com/BadIdeaFactory/corporate/issues/56)
 
 ## BuyTime
 ### Tagline
