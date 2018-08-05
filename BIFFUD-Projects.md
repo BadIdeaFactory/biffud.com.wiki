@@ -2,7 +2,7 @@ COMMON CONTENT: Tagline, description, github link, primary image, secondary imag
 
 ## The Glorious Contextubot
 ### Tagline
-Let's make the "big picture" as interesting as the viral one." 
+Let's make the "big picture" as interesting as the viral one.
 
 ### Description
 TBD
@@ -21,9 +21,11 @@ apparently they can't be uploaded to a wiki. whatever.
 * [TV News Record: Glorious ContextuBot making progress](https://blog.archive.org/2018/03/08/tv-news-record-glorious-contextubot-making-progress/)
 * [Knight Foundation awards $1 million to projects aimed at fighting misinformation](https://www.poynter.org/news/knight-foundation-awards-1-million-projects-aimed-fighting-misinformation)
 
-## Overengineered Diplomacy
+***
 
+## Overengineered Diplomacy
 ### Tagline
+A system to publicize friend-death as robustly as possible.
 
 ### Description
 
@@ -35,9 +37,11 @@ apparently they can't be uploaded to a wiki. whatever.
 
 ### Press Coverage
 
-## GeoChordinates
+***
 
+## GeoChordinates
 ### Tagline
+Convert locations to notes, and back.
 
 ### Description
 
