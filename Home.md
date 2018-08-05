@@ -3,7 +3,7 @@ This wiki is where we're gonna draft content that will wind up on the website (o
 1) [Home Page](https://github.com/BadIdeaFactory/biffud.com/wiki/Home-Page-Content)
 2) [Serious landing page (for serious business)](https://github.com/BadIdeaFactory/biffud.com/wiki/Serious-Landing-Page)
 3) [BIFFUD landing page (for BIFFUD business)](https://github.com/BadIdeaFactory/biffud.com/wiki/BIFFUD-Landing-Page)
-4) Projects / portfolio page -- github link, screen shots, associated links, press coverage
+4) [BIFFUD Projects](https://github.com/BadIdeaFactory/biffud.com/wiki/BIFFUD-Projects)
 5) Press page
 6) Members page
 7) About the company page
