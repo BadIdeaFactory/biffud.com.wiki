@@ -1,5 +1,3 @@
-# Some Potential Content...
-
 1. Logo, I guess, yeah we should probably have that
 
 2. Tagline: "Bad ideas, expertly implemented."
