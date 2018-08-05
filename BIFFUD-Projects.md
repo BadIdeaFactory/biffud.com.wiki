@@ -87,10 +87,6 @@ The Dark Materials trilogy is centered around a "Golden Compass". Its official n
 
 To use the compass, the user sets the three needles to three symbols that frame the question she is posing, and then the alethiometer spins the needles to three symbols to provide a cryptic answer. This answer is truth, but must be carefully interpreted.
 
-I would like to create a mobile app that replaces the 36 alethiometer symbols with emoji. The answers the app returns to users' queries will be almost completely random, but shrouded in the symbology of the novels, it'll be really hard to prove that.
-
-There's an emoji equivalent for each symbol on the compass. (Twitter's open sourced emoji collection may do it, but is two years out of date, so we may need to purchase the license to use Emoji One's updated collection).
-
 ### Associated Links
 * [GitHub Repo](https://github.com/BadIdeaFactory/the-emoji-compass)
 * [Project Application](https://github.com/BadIdeaFactory/corporate/issues/45)
