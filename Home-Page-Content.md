@@ -16,6 +16,10 @@
 - Link to code
 - Link to project page
 
+5.5. Client logos
+- Client Logo
+- Link to client's site
+
 6. Engagement
 - MySpace <-- we should make a myspace profile
 - Twitch
