@@ -1,13 +1,11 @@
-1. Logo, I guess, yeah we should probably have that
+Content (in no order)
 
-2. Tagline: "Bad ideas, expertly implemented."
-
-3. Company description: "Bad Idea Factory (BIFFUD) is a maker collective that uses technology to make people thinking face emoji. Our projects are either fun or funded--ideally both--and everything we create is open source."
+2. Company description
 
 4. Calls to action
 - "Submit an idea: propose a bad idea you want to build through BIFFUD."
 - "Become a Corporate Overlord: be the change you want to see."
-- "Give us money: Hire us, sponsor us, and/or pelt bags of gold for your general amusement."
+- "Give us money: Hire us, or pelt bags of gold for your general amusement."
 
 5. Featured Projects (dynamically generated)
 - Project Name
@@ -26,7 +24,8 @@
 - Twitter
 - Patreon
 
-Other Possible Things
-- Time + Date of Next Plotting Session
-- A very large thinking face emoji would probably make sense
+7. Testimonial(s)
 
+8. Section(s) of explanatory text with a section link (eg “blah blah blah blah” and then a button link to the about page)
+
+9. List of services we offer?
