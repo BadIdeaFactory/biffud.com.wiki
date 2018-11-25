@@ -1,3 +1,7 @@
+**Are you adding a project?** [Read documentation here](https://github.com/BadIdeaFactory/biffud.com/wiki/How-to-add-a-project).
+
+---
+
 ```
 COMMON CONTENT: Tagline, description, github link, project application, primary image, secondary images, associated links, press coverage, DONATE TO SUPPORT button, Needs, emoji, BIFFUD number.
 ```
